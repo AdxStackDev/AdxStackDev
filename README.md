@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=2600&pause=1000&color=A855F7&center=true&vCenter=true&width=1000&lines=Hi+%F0%9F%91%8B+I%27m+Aditya+Dixit;Backend+%26+Full-Stack+Engineer+from+India;Laravel+%7C+Python+%7C+AI-Enabled+Web+Apps;Building+SaaS%2C+APIs%2C+and+Data-Intensive+Systems;Turning+real-world+problems+into+reliable+products" alt="Typing SVG introduction" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=2600&pause=1000&color=A855F7&center=true&vCenter=true&width=1000&lines=Hi+%F0%9F%91%8B+I%27m+Aditya+Dixit;Full-Stack+Developer+from+India;PHP+%7C+Python+%7C+GenAI-Enabled+Web+Apps;Building+SaaS%2C+APIs%2C+and+Data-Intensive+Systems;Turning+real-world+problems+into+reliable+products" alt="Typing SVG introduction" />
 
 </div>
 
@@ -21,16 +21,13 @@
   <a href="mailto:dixit99304@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://adx.net.in/adx/resume2/aditya_dixit_resume.pdf">
-    <img src="https://img.shields.io/badge/Resume-Download-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download resume" />
-  </a>
 </p>
 
 ---
 
 ## About Me
 
-I am **Aditya Dixit**, a full-stack engineer from India focused on building **AI-enabled web applications, SaaS platforms, APIs and data-intensive systems**. I work primarily with **Laravel/PHP, Python, AI tools & Models, REST APIs, relational and NoSQL databases, cloud deployment, and automation**, with an emphasis on shipping reliable, business-ready products.
+I am **Aditya Dixit**, a full-stack engineer from India focused on building **AI-enabled web applications, SaaS platforms, APIs and data-intensive systems**. I work primarily with **PHP, Python, GenAI tools & Models, REST APIs, relational and NoSQL databases, cloud deployment, and automation**, with an emphasis on shipping reliable, business-ready products.
 
 I enjoy turning unclear business needs into maintainable software: from architecture and database design through API integrations, deployment, monitoring, and iteration. Alongside backend engineering, I build privacy-conscious AI tools using RAG, local LLMs, document processing, and machine-learning workflows.
 
@@ -39,9 +36,9 @@ name: Aditya Dixit
 role: Full-Stack Engineer
 location: India
 core_stack:
-  - PHP / Laravel
+  - PHP
   - Python
-  - JavaScript / React
+  - JavaScript
   - REST APIs
   - MySQL / PostgreSQL / MongoDB
   - AWS / Docker / Linux
