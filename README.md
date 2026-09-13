@@ -228,39 +228,21 @@ A modern, responsive developer portfolio with dark/light mode, polished animatio
 - **Create SaaS products:** Multi-tenant platforms, operational dashboards, business portals, booking/order systems, and scalable admin experiences.
 - **Integrate your stack:** Payments, CRMs, email tools, third-party APIs, data synchronization, reporting, and automation.
 - **Own deployment:** Dockerized applications, AWS/Linux infrastructure, environment management, HTTPS, database operations, and troubleshooting.
-
 ---
 
 ## Currently Building
-
 - **MenuHub:** A self-hosted QR-menu and ordering SaaS for restaurants and cafés.
 - **Local RAG Document Analyst:** Private, offline document intelligence with Laravel and Ollama.
 - **Automation Workflows:** Python-based agents and tools for monitoring, data collection, and content workflows.
 - **Production Readiness:** Dockerized deployment paths, improved documentation, tests, and live demos for flagship projects.
-
 ---
-
-## GitHub Analytics
-
+## Analytics
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AdxStackDev&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=A855F7&text_color=FFFFFF" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdxStackDev&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=FFFFFF&langs_count=8" alt="Top languages" />
-
-<br><br>
-
 <img width="98%" src="https://github-readme-streak-stats.herokuapp.com?user=AdxStackDev&theme=radical&hide_border=true&background=0D1117&ring=A855F7&fire=FF7A18&currStreakLabel=A855F7" alt="GitHub contribution streak" />
-
-<br><br>
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=AdxStackDev&theme=react-dark&hide_border=true&area=true&bg_color=0D1117&color=A855F7&line=A855F7&point=FFFFFF" alt="GitHub activity graph" />
 
 </div>
 
----
-
 ## How I Work
-
 <table>
   <tr>
     <td align="center" width="25%">
