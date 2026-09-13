@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=2600&pause=1000&color=A855F7&center=true&vCenter=true&width=1000&lines=Hi+%F0%9F%91%8B+I%27m+Aditya+Dixit;Full-Stack+Developer+from+India;PHP+%7C+Python+%7C+GenAI-Enabled+Web+Apps;Building+SaaS%2C+APIs%2C+and+Data-Intensive+Systems;Turning+real-world+problems+into+reliable+products" alt="Typing SVG introduction" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=2600&pause=1000&color=A855F7&center=true&vCenter=true&width=1000&lines=Hi+%F0%9F%91%8B+I%27m+Aditya+Dixit;Full-Stack+Developer;PHP+%7C+Python+%7C+AWS+%7C+Javascript+%7C+AgenticAI;Building+SaaS%2C+APIs%2C+and+Data-Intensive+Systems;Turning+real-world+problems+into+reliable+products" alt="Typing SVG introduction" />
 
 </div>
 
