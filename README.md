@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=2600&pause=1000&color=A855F7&center=true&vCenter=true&width=1000&lines=Hi+%F0%9F%91%8B+I%27m+Aditya+Dixit;Full-Stack+Developer;PHP+%7C+Python+%7C+AWS+%7C+Javascript+%7C+AgenticAI;Building+SaaS%2C+APIs%2C+and+Data-Intensive+Systems;Turning+real-world+problems+into+reliable+products" alt="Typing SVG introduction" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=2600&pause=1000&color=A855F7&center=true&vCenter=true&width=1000&lines=Aditya+Dixit;Full-Stack+Engineer;PHP+%7C+Python+%7C+AWS+%7C+JavaScript+%7C+Agentic+AI;Building+SaaS%2C+APIs%2C+and+Data-Intensive+Systems;Engineering+Reliable+Solutions+for+Real-World+Problems" alt="Aditya Dixit — Full-Stack Engineer" />
 
 </div>
 
@@ -8,7 +8,7 @@
   <img src="https://komarev.com/ghpvc/?username=AdxStackDev&label=Profile%20Views&color=7C3AED&style=for-the-badge" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/AdxStackDev?label=Followers&style=for-the-badge&color=0EA5E9" alt="GitHub followers" />
   <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-22C55E?style=for-the-badge" alt="Open to opportunities" />
-  <img src="https://img.shields.io/badge/Location-India-FF9933?style=for-the-badge" alt="Location India" />
+  <img src="https://img.shields.io/badge/Location-India-FF9933?style=for-the-badge" alt="Location: India" />
 </p>
 
 <p align="center">
@@ -25,128 +25,93 @@
 
 ---
 
-## About Me
+## About
 
-I am **Aditya Dixit**, a full-stack engineer from India focused on building **AI-enabled web applications, SaaS platforms, APIs and data-intensive systems**. I work primarily with **PHP, Python, GenAI tools & Models, REST APIs, relational and NoSQL databases, cloud deployment, and automation**, with an emphasis on shipping reliable, business-ready products.
+I am **Aditya Dixit**, a Full-Stack Engineer focused on building **AI-enabled web applications, SaaS platforms, APIs, and data-intensive systems**.
 
-I enjoy turning unclear business needs into maintainable software: from architecture and database design through API integrations, deployment, monitoring, and iteration. Alongside backend engineering, I build privacy-conscious AI tools using RAG, local LLMs, document processing, and machine-learning workflows.
+My primary engineering stack includes **Agentic AI, PHP, Python, JavaScript, REST APIs, SQL and NoSQL databases, AWS, Docker, Linux, and AI/LLM technologies**. I focus on designing software that is maintainable, production-oriented, and aligned with real business requirements.
+
+I work across the complete application lifecycle—from architecture and data modeling to API development, integrations, deployment, monitoring, and continuous improvement. I also develop privacy-conscious AI applications using **RAG, local LLMs, document processing, and machine-learning workflows**.
+
+### Engineering Profile
 
 ```yaml
 name: Aditya Dixit
 role: Full-Stack Engineer
 location: India
+
 core_stack:
   - PHP
   - Python
   - JavaScript
   - REST APIs
-  - MySQL / PostgreSQL / MongoDB
-  - AWS / Docker / Linux
-product_focus:
+  - MySQL
+  - PostgreSQL
+  - MongoDB
+  - AWS
+  - Docker
+
+specializations:
   - SaaS platforms and multi-tenant systems
-  - AI-enabled web apps (RAG, LLMs, ML)
-  - API-first backends and integrations
-  - Data-intensive dashboards and automation
+  - AI-enabled web applications
+  - RAG and LLM integrations
+  - API-first backend systems
+  - Data-intensive dashboards
+  - Automation and integrations
+  - Cloud deployment and infrastructure
+
 currently_building:
   - Local RAG knowledge bases with Laravel and Ollama
   - Self-hosted SaaS products
   - AI and automation workflows
 ```
 
----
-
-## Featured Projects
-
-### [MenuHub — Self-Hosted QR Menu SaaS](https://github.com/AdxStackDev/adx_laravel_menuhub)
-**Laravel · SaaS · QR Menus · Restaurant Ordering**
-
-A self-hosted platform that lets restaurants and cafés publish digital QR menus and accept browser-based orders without requiring customers to install an app. It demonstrates product thinking, business workflows, and an extensible SaaS foundation.
-
-[Repository](https://github.com/AdxStackDev/adx_laravel_menuhub) · Live demo coming soon
-
-### [AI Document Analyst — Local RAG Knowledge Base](https://github.com/AdxStackDev/laravel_rag_doc_analyst)
-**Laravel 13 · Ollama · RAG · Tailwind CSS v4 · Document Processing**
-
-A privacy-first, local knowledge base that enables users to chat with PDFs, Word files, and Excel files without sending documents to third-party AI providers. Built around local LLM inference with Ollama and a practical Laravel application workflow.
-
-[Repository](https://github.com/AdxStackDev/laravel_rag_doc_analyst) · Live demo coming soon
-
-### [Skin Condition Detector — AI Web Application](https://github.com/AdxStackDev/ml_skin1)
-**Python · YOLO · Computer Vision · Web Application**
-
-An AI-powered web application for detecting skin conditions with YOLO object-detection models. The project demonstrates applied computer vision and the path from an ML model to a user-facing product.
-
-[Repository](https://github.com/AdxStackDev/ml_skin1)
-
-### [Event Management System — Laravel + MongoDB](https://github.com/AdxStackDev/larav_eventos)
-**Laravel 12 · MongoDB · REST API · Tickets · Subscriptions**
-
-A comprehensive event-management backend with RESTful APIs for events, tickets, subscriptions, categories, locations, and tags. It demonstrates API design, domain modeling, and work with a NoSQL database.
-
-[Repository](https://github.com/AdxStackDev/larav_eventos)
-
-### [NSE F&O Participant Dashboard](https://github.com/AdxStackDev/php_nse_oi_data)
-**PHP · Financial Data · Analytics Dashboard · Market Sentiment**
-
-A dashboard for analyzing NSE Futures and Options participant-wise data, helping users track positions across Clients, FIIs, DIIs, and PROs and identify potential market-sentiment shifts.
-
-[Repository](https://github.com/AdxStackDev/php_nse_oi_data)
-
-### [Portfolio — Astro, React, and Tailwind](https://github.com/AdxStackDev/my-portfolio)
-**Astro · React · TypeScript · Tailwind CSS**
-
-A modern, responsive developer portfolio with dark/light mode, polished animations, and fast performance.
-
-[Repository](https://github.com/AdxStackDev/my-portfolio) · [Visit portfolio](https://adxdev.vercel.app/)
-
----
-
 ## What I Build
 
 <table>
   <tr>
     <td width="50%">
-      <h3>Backend & API Platforms</h3>
-      <p>Secure Laravel and Python backends, REST APIs, authentication, role-based access, queues, integrations, database design, and maintainable service architecture.</p>
+      <h3>Backend & API Engineering</h3>
+      <p>Laravel and Python backends, REST APIs, authentication, authorization, queues, integrations, database design, and maintainable service architectures.</p>
     </td>
     <td width="50%">
       <h3>AI-Enabled Products</h3>
-      <p>RAG knowledge bases, document-processing workflows, local LLM integrations, AI-assisted automation, and web applications that make models useful to real users.</p>
+      <p>RAG knowledge bases, document-processing pipelines, local LLM integrations, AI-assisted automation, and practical applications that connect AI capabilities with real user workflows.</p>
     </td>
   </tr>
   <tr>
     <td width="50%">
       <h3>SaaS & Business Applications</h3>
-      <p>Multi-tenant platforms, dashboards, admin panels, booking systems, portals, order workflows, and database-driven tools that solve operational problems.</p>
+      <p>Multi-tenant platforms, operational dashboards, admin systems, booking platforms, portals, order workflows, and database-driven applications designed around business processes.</p>
     </td>
     <td width="50%">
       <h3>Integrations & Automation</h3>
-      <p>Payment gateways, CRMs, email platforms, third-party APIs, data synchronization, reporting, lead capture, and repeatable automation workflows.</p>
+      <p>Payment gateways, CRM integrations, email platforms, third-party APIs, data synchronization, reporting pipelines, lead-management workflows, and repeatable automation.</p>
     </td>
   </tr>
   <tr>
     <td width="50%">
       <h3>Cloud & Deployment</h3>
-      <p>AWS, Linux servers, Docker, environment configuration, database setup, Git workflows, HTTPS, backups, server troubleshooting, and deployment automation.</p>
+      <p>AWS infrastructure, Linux servers, Dockerized applications, environment management, database operations, Git workflows, HTTPS, backups, troubleshooting, and deployment automation.</p>
     </td>
     <td width="50%">
       <h3>Modern Web Interfaces</h3>
-      <p>Responsive React, Tailwind CSS, Blade, and JavaScript interfaces designed to make complex workflows clear, fast, and practical.</p>
+      <p>Responsive React, Tailwind CSS, Blade, and JavaScript interfaces designed to make complex workflows intuitive, efficient, and maintainable.</p>
     </td>
   </tr>
 </table>
 
 ---
 
-## Tech Stack
+## Technology Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,laravel,python,js,react,typescript,mysql,postgres,mongodb,html,css,tailwind,aws,docker,linux,git,github,postman&perline=9" alt="Technology icons" />
+<img src="https://skillicons.dev/icons?i=php,laravel,python,js,react,typescript,mysql,postgres,mongodb,html,css,tailwind,aws,docker,linux,git,github,postman&perline=9" alt="Technology stack" />
 
 </div>
 
-### Backend and AI
+### Backend & AI
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
@@ -164,7 +129,7 @@ A modern, responsive developer portfolio with dark/light mode, polished animatio
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### Data and Infrastructure
+### Data & Infrastructure
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -173,13 +138,13 @@ A modern, responsive developer portfolio with dark/light mode, polished animatio
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-### Tools and Integrations
+### Tools & Integrations
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759E?style=for-the-badge&logo=wordpress&logoColor=white)
 ![API Integration](https://img.shields.io/badge/API%20Integration-22C55E?style=for-the-badge)
 
 ---
@@ -190,101 +155,102 @@ A modern, responsive developer portfolio with dark/light mode, polished animatio
   <tr>
     <td width="50%">
       <b>Backend & API Engineering</b><br>
-      <img src="https://geps.dev/progress/92?dangerColor=7C2D12&warningColor=CA8A04&successColor=A855F7" alt="Backend and API engineering" />
+      <img src="https://geps.dev/progress/92?dangerColor=7C2D12&warningColor=CA8A04&successColor=A855F7" alt="Backend and API engineering — 92%" />
     </td>
     <td width="50%">
       <b>System Design & Architecture</b><br>
-      <img src="https://geps.dev/progress/82?dangerColor=7C2D12&warningColor=CA8A04&successColor=A855F7" alt="System design and architecture" />
+      <img src="https://geps.dev/progress/82?dangerColor=7C2D12&warningColor=CA8A04&successColor=A855F7" alt="System design and architecture — 82%" />
     </td>
   </tr>
   <tr>
     <td width="50%">
       <b>SaaS & Business Systems</b><br>
-      <img src="https://geps.dev/progress/86?dangerColor=7C2D12&warningColor=CA8A04&successColor=A855F7" alt="SaaS and business systems" />
+      <img src="https://geps.dev/progress/86?dangerColor=7C2D12&warningColor=CA8A04&successColor=A855F7" alt="SaaS and business systems — 86%" />
     </td>
     <td width="50%">
       <b>AI / ML Integration</b><br>
-      <img src="https://geps.dev/progress/78?dangerColor=7C2D12&warningColor=CA8A04&successColor=A855F7" alt="AI and ML integration" />
+      <img src="https://geps.dev/progress/78?dangerColor=7C2D12&warningColor=CA8A04&successColor=A855F7" alt="AI and ML integration — 78%" />
     </td>
   </tr>
   <tr>
     <td width="50%">
       <b>Databases & Data Modeling</b><br>
-      <img src="https://geps.dev/progress/88?dangerColor=7C2D12&warningColor=CA8A04&successColor=A855F7" alt="Databases and data modeling" />
+      <img src="https://geps.dev/progress/88?dangerColor=7C2D12&warningColor=CA8A04&successColor=A855F7" alt="Databases and data modeling — 88%" />
     </td>
     <td width="50%">
       <b>Cloud, Docker & Deployment</b><br>
-      <img src="https://geps.dev/progress/80?dangerColor=7C2D12&warningColor=CA8A04&successColor=A855F7" alt="Cloud Docker and deployment" />
+      <img src="https://geps.dev/progress/80?dangerColor=7C2D12&warningColor=CA8A04&successColor=A855F7" alt="Cloud, Docker and deployment — 80%" />
     </td>
   </tr>
 </table>
 
 ---
 
-## How I Can Help
+## How I Contribute
 
-- **Build dependable backends:** Laravel/PHP and Python services, REST APIs, authentication, role-based access, queues, and well-designed database models.
-- **Ship AI-enabled features:** Local RAG, document Q&A, LLM integrations, model-backed workflows, and privacy-conscious internal tools.
-- **Create SaaS products:** Multi-tenant platforms, operational dashboards, business portals, booking/order systems, and scalable admin experiences.
-- **Integrate your stack:** Payments, CRMs, email tools, third-party APIs, data synchronization, reporting, and automation.
-- **Own deployment:** Dockerized applications, AWS/Linux infrastructure, environment management, HTTPS, database operations, and troubleshooting.
----
+- **Backend engineering:** Build Laravel/PHP and Python services, REST APIs, authentication and authorization flows, queues, integrations, and structured database models.
+- **AI product development:** Develop Agentic Apps, RAG systems, document Q&A workflows, LLM integrations, model-backed features, and privacy-conscious internal tools.
+- **SaaS development:** Design multi-tenant platforms, operational dashboards, business portals, booking and ordering systems, and scalable administrative interfaces.
+- **System integration:** Connect payment providers, CRMs, email services, third-party APIs, data synchronization pipelines, reporting systems, and automation workflows.
+- **Cloud & deployment:** Deploy Dockerized applications on AWS/Linux environments and manage configuration, HTTPS, databases, backups, and production troubleshooting.
 
-## Currently Building
-- **MenuHub:** A self-hosted QR-menu and ordering SaaS for restaurants and cafés.
-- **Local RAG Document Analyst:** Private, offline document intelligence with Laravel and Ollama.
-- **Automation Workflows:** Python-based agents and tools for monitoring, data collection, and content workflows.
-- **Production Readiness:** Dockerized deployment paths, improved documentation, tests, and live demos for flagship projects.
----
-## Analytics
 <div align="center">
+
 <img width="98%" src="https://github-readme-streak-stats.herokuapp.com?user=AdxStackDev&theme=radical&hide_border=true&background=0D1117&ring=A855F7&fire=FF7A18&currStreakLabel=A855F7" alt="GitHub contribution streak" />
 
 </div>
 
-## How I Work
+---
+
+## Engineering Approach
+
 <table>
   <tr>
     <td align="center" width="25%">
-      <img src="https://img.shields.io/badge/01-Discover-7C3AED?style=for-the-badge" alt="Step 1 Discover" />
+      <img src="https://img.shields.io/badge/01-Discover-7C3AED?style=for-the-badge" alt="Step 1: Discover" />
       <br><br>
-      <p>Clarify the user problem, goals, technical constraints, workflows, and success metrics.</p>
+      <p>Clarify the problem, business objectives, technical constraints, workflows, and measurable success criteria.</p>
     </td>
     <td align="center" width="25%">
-      <img src="https://img.shields.io/badge/02-Design-0EA5E9?style=for-the-badge" alt="Step 2 Design" />
+      <img src="https://img.shields.io/badge/02-Design-0EA5E9?style=for-the-badge" alt="Step 2: Design" />
       <br><br>
-      <p>Plan system boundaries, APIs, data models, security, deployment, and a practical delivery path.</p>
+      <p>Define system boundaries, APIs, data models, security considerations, deployment architecture, and delivery strategy.</p>
     </td>
     <td align="center" width="25%">
-      <img src="https://img.shields.io/badge/03-Build%20%26%20Test-22C55E?style=for-the-badge" alt="Step 3 Build and Test" />
+      <img src="https://img.shields.io/badge/03-Build%20%26%20Test-22C55E?style=for-the-badge" alt="Step 3: Build and Test" />
       <br><br>
-      <p>Build maintainable features, test important flows, handle failure cases, and iterate with feedback.</p>
+      <p>Implement maintainable features, test critical workflows, handle failure scenarios, and iterate based on feedback.</p>
     </td>
     <td align="center" width="25%">
-      <img src="https://img.shields.io/badge/04-Deploy%20%26%20Improve-F97316?style=for-the-badge" alt="Step 4 Deploy and Improve" />
+      <img src="https://img.shields.io/badge/04-Deploy%20%26%20Improve-F97316?style=for-the-badge" alt="Step 4: Deploy and Improve" />
       <br><br>
-      <p>Deploy reliably, document handover, monitor the application, and improve based on real usage.</p>
+      <p>Deploy reliably, document the system, monitor production behavior, and continuously improve based on real usage.</p>
     </td>
   </tr>
 </table>
 
 ---
 
-## Work With Me
+## Open to Opportunities
 
-I am open to **backend/full-stack roles, AI-enabled product work, freelance engagements, and technical collaborations**. I can contribute across API development, Laravel systems, Python automation, AI integration, SaaS architecture, database-backed applications, cloud deployment, and third-party integrations.
+I am open to **backend and full-stack engineering roles, AI-enabled product development, freelance engagements, and technical collaborations**.
+
+I can contribute across **API development, Laravel/PHP systems, Python automation, AI/LLM integration, SaaS architecture, database-driven applications, cloud deployment, and third-party integrations**.
 
 <div align="center">
 
 <a href="mailto:dixit99304@gmail.com">
   <img src="https://img.shields.io/badge/Start%20a%20Conversation-Email%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Aditya" />
 </a>
+
 <a href="https://www.linkedin.com/in/aditya-dixit-6b10a625b">
   <img src="https://img.shields.io/badge/Connect%20on-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
 </a>
+
 <a href="https://adx.net.in/adx/resume2/aditya_dixit_resume.pdf">
   <img src="https://img.shields.io/badge/Download-Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download resume" />
 </a>
+
 <a href="https://adxdev.vercel.app/">
   <img src="https://img.shields.io/badge/View-Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View portfolio" />
 </a>
@@ -295,10 +261,10 @@ I am open to **backend/full-stack roles, AI-enabled product work, freelance enga
 
 <div align="center">
 
-<h3>Thanks for visiting</h3>
+<h3>Explore the Work</h3>
 
-<p>Explore my featured projects, connect with me, or reach out to discuss a product, backend system, AI workflow, or collaboration.</p>
+<p>Explore the featured projects, review the engineering stack, connect on LinkedIn, or get in touch to discuss backend systems, AI-enabled products, SaaS platforms, or technical collaborations.</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:0D1117,50:7C3AED,100:A855F7&animation=twinkling" alt="Footer wave" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:0D1117,50:7C3AED,100:A855F7&animation=twinkling" alt="Footer" />
 
 </div>
